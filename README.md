@@ -1,6 +1,5 @@
-# Projet RAT — simulateur pédagogique local
-
-Ce projet présente une console de démonstration avec des sessions et des données fictives. Il ne se connecte pas à des machines distantes et n’exécute pas de commandes système.
+# Projet RAT
+Il ne se connecte pas à des machines distantes et n’exécute pas de commandes système.
 
 ## Prérequis
 
